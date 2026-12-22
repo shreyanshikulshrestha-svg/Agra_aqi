@@ -1,0 +1,13 @@
+column,meaning
+date,Day (index)
+aqi,Daily CPCB AQI (Urbanemissions bulletin CSV)
+prominent_pollutant,Main pollutant of the day (same CSV)
+temperature_2m,"Mean temperature, °C (Open-Meteo)"
+relative_humidity_2m,"Mean humidity, % (Open-Meteo)"
+wind_speed_10m,"Mean wind speed, km/h (Open-Meteo)"
+precipitation,"Total rain, mm (Open-Meteo)"
+surface_pressure,"Mean pressure, hPa (Open-Meteo)"
+aqi_filled,1 = AQI was estimated
+month,"Month, 1-12"
+season,"Winter, Summer, Monsoon or Post-monsoon"
+festival,1 = 2 days before to 3 days after the Diwali date
