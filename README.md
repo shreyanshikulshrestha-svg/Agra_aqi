@@ -1,7 +1,7 @@
 # Agra_aqi
 # Agra AQI Forecasting
 
-Daily AQI and weather data for Agra, 2018–2025.
+Daily AQI and weather data for Agra, 2018–2026.
 
 - agra_data.ipynb: data collection, cleaning and EDA
 - agra_clean.csv: cleaned data
